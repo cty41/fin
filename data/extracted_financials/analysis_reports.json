@@ -1,0 +1,45 @@
+[
+  {
+    "company": "25Q1_CN_Announcement",
+    "generated_at": "2026-03-15T22:37:03.119033",
+    "metrics": {},
+    "ratios": {},
+    "dupont_analysis": {},
+    "valuation": {}
+  },
+  {
+    "company": "25Q2 AC_CHN",
+    "generated_at": "2026-03-15T22:37:03.119106",
+    "metrics": {},
+    "ratios": {},
+    "dupont_analysis": {},
+    "valuation": {}
+  },
+  {
+    "company": "25Q3 CN AC",
+    "generated_at": "2026-03-15T22:37:03.119177",
+    "metrics": {
+      "revenue": {
+        "name": "分部收入",
+        "value": 142100988.0
+      },
+      "cost_of_revenue": {
+        "name": "銷售成本",
+        "value": -125502596.0
+      },
+      "gross_profit": {
+        "name": "毛利╱（虧損）",
+        "value": 16598392.0
+      }
+    },
+    "ratios": {
+      "gross_margin": {
+        "name": "毛利率",
+        "value": 0.1168070133333626,
+        "category": "profitability"
+      }
+    },
+    "dupont_analysis": {},
+    "valuation": {}
+  }
+]

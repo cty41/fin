@@ -56,3 +56,10 @@ chromedriver/
 # 临时文件
 *.tmp
 *.bak
+
+# 测试输出文件
+Financial_Report/*.md
+Financial_Report/*.docx
+
+# 调试文件
+debug_*.html
